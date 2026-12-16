@@ -1,0 +1,8 @@
+{
+  "name": "INNERSPACE — Creative Cheesecake Workshop Studio",
+  "description": "A Little Space to Create Something Sweet. Creative cheesecake baking workshop studio with class booking, manual payment verification, participant portal, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
